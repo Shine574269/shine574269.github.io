@@ -40,8 +40,8 @@
 </section>
 <section class="card" id="live-demo"><h2>Live search</h2><p>Type any topic or click a chip above, then choose a result to see similar talks. Runs in your browser with the same TF-IDF settings as the Python app.</p><div style="display:flex;gap:9px;flex-wrap:wrap"><input aria-label="Search TED Talks" id="ted-query" value="" style="flex:1;min-width:200px;padding:13px;border-radius:8px;background:#07131a;color:#fff;border:1px solid #56776a" placeholder="Try “climate change” or “education creativity”"><button id="ted-run" class="btn">Search</button></div><p id="ted-status">Loading searchable index...</p><div id="ted-results"></div><h3 id="similar-title"></h3><div id="ted-similar"></div></section>
 <section class="overview" aria-label="Project summary">
-<article><h2>Challenge</h2><p>Help users find relevant talks from a free-text query, then discover similar talks once they find one they like.</p></article>
-<article><h2>What I did</h2><p>Cleaned and combined titles, descriptions and tags, built a 5,000-feature unigram/bigram TF-IDF index, and ranked results by cosine similarity in a Tkinter desktop app.</p></article>
+<article><h2>Problem &amp; goal</h2><p>Help users find relevant talks from a free-text query, then discover similar talks once they find one they like.</p></article>
+<article><h2>My contribution</h2><p>Cleaned and combined titles, descriptions and tags, built a 5,000-feature unigram/bigram TF-IDF index, and ranked results by cosine similarity in a Tkinter desktop app.</p></article>
 <article><h2>Outcome</h2><p>On the evaluated “education creativity” query: Precision@5 = 0.80, Precision@10 = 0.60, Recall@10 = 0.75. Main limitation: synonyms are not matched.</p></article>
 </section>
 <section class="study-section"><h2>How a query is ranked</h2><ol class="flow"><li>Title + description + tags</li><li>Normalise text</li><li>TF-IDF vectors</li><li>Cosine similarity</li><li>Top-k results</li></ol></section>

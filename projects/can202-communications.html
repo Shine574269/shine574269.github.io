@@ -32,8 +32,8 @@
 <figure class="hero-media"><img src="../assets/diagrams/can202-pipeline.png?v=1" alt="Receiver chain: ten DSB-SC channels, RF filter at 220 kHz, first mixer, 50 kHz IF filter, second mixer, low-pass filter and resampling to 10 kHz" loading="eager" fetchpriority="high"><figcaption>The superheterodyne receiver I built in Question 2.</figcaption></figure>
 <div class="stat-strip"><div><strong>600 kHz</strong><span>DSB-SC carrier for the audio link</span></div><div><strong>10</strong><span>stations sharing 100–280 kHz</span></div><div><strong>0.9997</strong><span>correlation with the matched track (all others below 0.1)</span></div></div>
 <section class="overview" aria-label="Project summary">
-<article><h2>Challenge</h2><p>Send audio over a radio carrier and get it back intact, then pick a single station out of a crowded band.</p></article>
-<article><h2>What I did</h2><p>Wrote the full chain in MATLAB: resampling, modulation, coherent demodulation and FIR filtering, then a two-stage superheterodyne receiver and an FM analysis.</p></article>
+<article><h2>Problem &amp; goal</h2><p>Send audio over a radio carrier and get it back intact, then pick a single station out of a crowded band.</p></article>
+<article><h2>My contribution</h2><p>Wrote the full chain in MATLAB: resampling, modulation, coherent demodulation and FIR filtering, then a two-stage superheterodyne receiver and an FM analysis.</p></article>
 <article><h2>Outcome</h2><p>The recovered audio matched the original, and the receiver identified the correct track (004) out of ten by cross-correlation.</p></article>
 </section>
 <div class="labs labs-natural">

@@ -607,6 +607,19 @@
       .about-panel strong {
         color: #d8f9e7;
       }
+      .research-panel .objectives {
+        margin: 0;
+        padding-left: 1.1em;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #b0c0c1;
+      }
+      .research-panel .objectives li {
+        margin: 0 0 6px;
+      }
+      .research-panel .objectives li::marker {
+        color: var(--mint);
+      }
       @media (max-width: 750px) {
         .about-grid {
           grid-template-columns: 1fr;
@@ -742,14 +755,19 @@
               </p>
             </div>
             <div class="panel about-panel research-panel">
-              <span class="research-kicker">RESEARCH INTERESTS &amp; CAREER GOAL</span>
+              <span class="research-kicker">RESEARCH INTERESTS &amp; OBJECTIVES</span>
               <h3>Perception, learning &amp; autonomous robotics</h3>
               <p>
                 How robots perceive changing environments, learn from experience and act under uncertainty, including when tracking fails because of occlusion
                 or motion.
               </p>
               <p><strong>Interests:</strong> computer vision, adaptive learning, autonomous navigation and human–robot interaction.</p>
-              <p><strong>Career goal:</strong> building autonomous systems for manufacturing and logistics that combine perception, learning and control.</p>
+              <p><strong>Objectives:</strong></p>
+              <ul class="objectives">
+                <li><strong>Now (MSc, 2026–27):</strong> build hands-on depth in robot control, ROS-based systems and hardware integration through coursework and team projects.</li>
+                <li><strong>Next (PhD, from 2027):</strong> research robust learned manipulation, i.e. imitation-learning policies that stay reliable under sensor noise and contact disturbances, using visual and tactile feedback and working alongside human operators.</li>
+                <li><strong>Long term:</strong> build autonomous systems for manufacturing and logistics that combine perception, learning and control.</li>
+              </ul>
             </div>
           </div>
         </div>
