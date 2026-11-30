@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Research assistant project: U-Net model with a boundary-weighted loss to enhance degraded chest X-rays for pneumonia detection.">
+<meta name="description" content="Research project: U-Net model with a boundary-weighted loss to enhance degraded chest X-rays for pneumonia detection.">
 <title>Chest X-ray Enhancement with U-Net — Mengxuan Shen</title>
 <link rel="stylesheet" href="../assets/project-study.css?v=23">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Mengxuan Shen — Robotics Portfolio" />
 <meta property="og:title" content="Chest X-ray Enhancement with U-Net — Mengxuan Shen" />
-<meta property="og:description" content="Research assistant project: U-Net model with a boundary-weighted loss to enhance degraded chest X-rays for pneumonia detection." />
+<meta property="og:description" content="Research project: U-Net model with a boundary-weighted loss to enhance degraded chest X-rays for pneumonia detection." />
 <meta property="og:url" content="https://shine574269.github.io/projects/xray-enhancement.html" />
 <meta property="og:image" content="https://shine574269.github.io/assets/og/xray-enhancement.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -24,11 +24,11 @@
 <main>
 <a class="back" href="../index.html#p-xray-enhancement">← All projects</a>
 <header class="project-header">
-<p class="eyebrow">Medical imaging · Deep learning · Research assistant</p>
+<p class="eyebrow">Medical imaging · Deep learning · Research project</p>
 <h1>Chest X-ray Enhancement with U-Net</h1>
 <p class="lead">A deep-learning model that restores contrast and sharpness in degraded chest X-rays.</p>
 </header>
-<figure class="hero-media"><img src="../assets/diagrams/xray-unet-arch.png?v=1" alt="U-Net encoder–decoder with skip connections from degraded to enhanced X-ray" loading="eager" fetchpriority="high"><figcaption>Schematic of the U-Net encoder–decoder with skip connections.</figcaption></figure><section class="study-section"><h2>Three ways X-rays degrade</h2><div class="chips"><span>Poor contrast</span><span>Motion blur</span><span>Inadequate exposure</span></div><p>Each can hide the signs a clinician looks for when screening for pneumonia.</p></section><section class="study-section"><h2>Two design decisions</h2><div class="compare"><div><h3>Standard loss</h3><p>Treats every image area equally, so the regions that matter most for diagnosis get no special attention.</p></div><div class="after"><h3>My weighted loss</h3><p>Extra weight on anatomical boundaries and suspected abnormal regions, where reconstruction quality matters for diagnosis.</p></div></div><p>Elastic deformations and intensity variations were added as augmentation so the model copes with different anatomy and exposure conditions.</p></section><section class="study-section"><h2>Training pipeline</h2><figure><img src="../assets/diagrams/xray-unet.png?v=1" alt="Pipeline: degraded X-ray, augmentation, U-Net, weighted loss, enhanced image" loading="lazy"><figcaption>From degraded input to enhanced output.</figcaption></figure></section><p class="note"><strong>Context:</strong> Research Assistant, Medical Imaging Group, Feb – Jun 2024. Patient images cannot be shared publicly.</p>
+<figure class="hero-media"><img src="../assets/diagrams/xray-unet-arch.png?v=1" alt="U-Net encoder–decoder with skip connections from degraded to enhanced X-ray" loading="eager" fetchpriority="high"><figcaption>Schematic of the U-Net encoder–decoder with skip connections.</figcaption></figure><section class="study-section"><h2>Three ways X-rays degrade</h2><div class="chips"><span>Poor contrast</span><span>Motion blur</span><span>Inadequate exposure</span></div><p>Each can hide the signs a clinician looks for when screening for pneumonia.</p></section><section class="study-section"><h2>Two design decisions</h2><div class="compare"><div><h3>Standard loss</h3><p>Treats every image area equally, so the regions that matter most for diagnosis get no special attention.</p></div><div class="after"><h3>My weighted loss</h3><p>Extra weight on anatomical boundaries and suspected abnormal regions, where reconstruction quality matters for diagnosis.</p></div></div><p>Elastic deformations and intensity variations were added as augmentation so the model copes with different anatomy and exposure conditions.</p></section><section class="study-section"><h2>Training pipeline</h2><figure><img src="../assets/diagrams/xray-unet.png?v=1" alt="Pipeline: degraded X-ray, augmentation, U-Net, weighted loss, enhanced image" loading="lazy"><figcaption>From degraded input to enhanced output.</figcaption></figure></section><p class="note"><strong>Context:</strong> Medical imaging research project, Feb – Jun 2024. Patient images cannot be shared publicly.</p>
 <nav class="project-return" aria-label="Return to portfolio"><a class="btn return-button" href="../index.html#p-xray-enhancement">← Back to all projects</a></nav>
 <footer>© 2026 Mengxuan Shen · <a href="../index.html#contact">Contact</a> · <a href="../index.html#p-xray-enhancement">All projects</a></footer>
 </main>
