@@ -1,0 +1,155 @@
+% Mengxuan Shen -- CV source
+% Compile with:  pdflatex Mengxuan_Shen_CV.tex
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=1.4cm,bottom=1.4cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\definecolor{subtle}{gray}{0.40}
+
+% ---------- Section style: large heading with a full-width rule ----------
+\titleformat{\section}{\Large\bfseries}{}{0pt}{}[\vspace{-0.6ex}\titlerule]
+\titlespacing*{\section}{0pt}{1.6ex}{1.0ex}
+
+% ---------- Bullet lists ----------
+\setlist[itemize]{label=$\circ$,leftmargin=1.2em,itemsep=0.25ex,topsep=0.2ex,parsep=0pt,font=\small}
+
+% ---------- Entry macros ----------
+% \entry{Title}{Subtitle (italic)}{Dates}
+\newcommand{\entry}[3]{%
+  \par\needspace{4\baselineskip}\vspace{0.6ex}{\bfseries #1}\par
+  {\small\itshape #2\hfill #3}\par\vspace{-0.2ex}}
+% \entrysplit{Title}{Dates} -- for entries whose title already names the organisation
+\newcommand{\entrysplit}[2]{%
+  \par\needspace{4\baselineskip}\vspace{0.6ex}{\bfseries #1}\par
+  {\small\itshape\hfill #2}\par\vspace{-0.2ex}}
+\newenvironment{bullets}{\begin{itemize}\small}{\end{itemize}}
+\newcommand{\sep}{\enspace\textbullet\enspace}
+
+\begin{document}
+
+% ======================= Header =======================
+\begin{center}
+  {\fontsize{24}{28}\selectfont\bfseries Mengxuan Shen}\\[0.6ex]
+  {\large\color{subtle} MSc Robotics \,|\, University of Manchester}\\[0.8ex]
+  {\small
+    Manchester, United Kingdom\sep
+    \href{mailto:shenmengxuan984@gmail.com}{shenmengxuan984@gmail.com}\sep
+    \href{https://shine574269.github.io}{shine574269.github.io}\\[0.3ex]
+    \href{https://github.com/Shine574269}{github.com/Shine574269}\sep
+    \href{https://www.linkedin.com/in/mengxuan-shen-88a547360/}{linkedin.com/in/mengxuan-shen-88a547360}}
+\end{center}
+
+% ======================= Education =======================
+\section*{Education}
+
+\entry{The University of Manchester}{MSc Robotics}{2026--2027}
+
+\entry{Xi'an Jiaotong-Liverpool University}{BEng Digital Media Technology, \textbf{First-Class Honours}}{Aug.~2022--Jun.~2026}
+\begin{bullets}
+  \item Relevant modules: Artificial Intelligence, Image Processing, Embedded Computer Systems, Microprocessor Systems, Computer Graphics, Signals and Systems, Electronic Circuits, Mobile Computing, Human-Centric Computing.
+  \item Final-year thesis: \textit{Multi-Head Learning for Computation Offloading in Mobile Edge Computing} (see Research).
+\end{bullets}
+
+% ======================= Internship Experience =======================
+\section*{Internship Experience}
+
+\entrysplit{Vision System Assistant, Hebei Beifang Welding Tools Co., Ltd.}{Jul.~2025--Sep.~2025}
+\begin{bullets}
+  \item Addressed a quality-inspection bottleneck where manual checking of robotic welding seams took 3--5 minutes per electrode holder; proposed an image-based pre-screening tool to flag obvious defects before human verification.
+  \item Collected 450 weld images with the workshop's industrial camera and wrote Python/OpenCV scripts to extract seam regions using edge detection and morphological operations; labelled crack, porosity and incomplete-fusion patterns as ground truth.
+  \item With a senior engineer, implemented a defect-detection pipeline combining Canny edge detection (cracks) and contour analysis (porosity), tuning thresholds with feedback from two QC inspectors across 120 test cases.
+\end{bullets}
+
+\entrysplit{Defect Analysis Intern, Hebei Jincheng Yuan Electric Power Tools Co., Ltd.}{Jul.~2024--Oct.~2024}
+\begin{bullets}
+  \item Investigated a 30\% false-alarm rate in a newly deployed automated inspection system for insulated tool handles by analysing 200 misclassified images; used histogram analysis to quantify brightness differences between true defects and false positives.
+  \item Built a Python/OpenCV preprocessing pipeline comparing Gaussian, median and bilateral filtering; adaptive histogram equalisation with morphological closing reduced lighting-induced false alarms by 45\% in controlled tests on 150 samples.
+\end{bullets}
+
+% ======================= Research Experience =======================
+\section*{Research Experience}
+
+\entry{Multi-Head Learning for Edge Computing Offloading}{Final-Year Thesis, Xi'an Jiaotong-Liverpool University}{2025--2026}
+\begin{bullets}
+  \item Extended a shared-backbone multi-task network (MTFNN-CO baseline) with five specialised prediction heads to decide which mobile tasks to offload to an edge server (Python, TensorFlow/Keras).
+  \item Designed an ``enhanced gating'' head selector using only deployment-available signals; it outperformed voting and input-only gating at every scale tested (e.g.\ 82.4\% vs 79.1\% decision accuracy at four users).
+\end{bullets}
+
+\entry{Retrieval-Augmented Generation for Research Question Answering}{Research Assistant under Prof.\ Philipp Koehn (Johns Hopkins University)}{May~2023--Sep.~2023}
+\begin{bullets}
+  \item Built a hybrid retrieval pipeline (BM25 filtering, then Sentence-BERT embeddings with a FAISS index for semantic re-ranking) to cut query response time while keeping relevant papers in the top results.
+\end{bullets}
+
+% ======================= Project Experience =======================
+\section*{Project Experience}
+
+\entry{Vision-Guided Robotic Control for Hand Rehabilitation}{Robotics research project}{Oct.~2024--Feb.~2025}
+\begin{bullets}
+  \item Developed a real-time visual feedback system for a rehabilitation robot that previously followed fixed trajectories, detecting hand keypoints with OpenCV and MediaPipe from an overhead camera.
+  \item Designed a position-based visual servoing controller in Python, mapping joint coordinates from image space to the robot frame through calibration matrices to adjust trajectories to the patient's actual position.
+  \item Integrated visual feedback into the control loop so the robot adapted when subjects shifted posture, reducing the need for manual therapist intervention.
+\end{bullets}
+
+\entry{Intelligent Umbrella for Rainy-Day Navigation}{Team Leader, Jiangsu Provincial College Robot Creativity Competition --- \textbf{Second Prize}}{Mar.~2025--Jun.~2025}
+\begin{bullets}
+  \item Led a team of four to prototype a smart umbrella with LED lighting, NFC, GPS tracking and 4G connectivity; wrote Arduino C/C++ for NFC data exchange, GPS acquisition and 4G communication.
+  \item Designed structural parts in CAD and 3D-printed iterative prototypes; managed task allocation, troubleshooting and the competition demonstration.
+\end{bullets}
+
+\entry{Deep Learning for Medical Image Enhancement}{Medical imaging research project}{Feb.~2024--Jun.~2024}
+\begin{bullets}
+  \item Built a U-Net enhancement model for degraded chest X-rays (poor contrast, motion blur, under-exposure), with a weighted loss emphasising anatomical boundaries and suspected abnormal regions, plus elastic and intensity augmentation.
+\end{bullets}
+
+\entry{Edge Machine Learning for IoT Navigation System}{Embedded machine learning project}{Jan.~2024--May~2024}
+\begin{bullets}
+  \item Developed an on-device decision-tree model for a smart umbrella to recommend routes from weather patterns without cloud dependency, using GPS and environmental sensor data, deployable on Arduino hardware.
+\end{bullets}
+
+\entry{AI Personal Assistant Mobile Application (AIVA)}{UI/UX Designer}{Mar.~2025--May~2025}
+\begin{bullets}
+  \item Designed the full interface for an AI assistant app (scheduling, diet recommendations, decision support) in Figma, from wireframes to high-fidelity interactive prototypes.
+\end{bullets}
+
+\entry{Other Projects}{Source code and demos: shine574269.github.io}{2024--2026}
+\begin{bullets}
+  \item DailySense Android app (UI design and calendar module); TED Talks TF-IDF search and recommendation system; Unity 2D shooter (C\#); 8051 embedded pulse counter (C); OpenGL graphics (C++); MATLAB image processing and eigenface recognition.
+  \item Mathematical Contest in Modeling: led a three-member team through a 96-hour optimisation problem using Python, Java and MATLAB.
+\end{bullets}
+
+% ======================= Awards =======================
+\section*{Awards}
+\begin{bullets}
+  \item Second Prize, Jiangsu Provincial College Intelligent Robot Creativity Competition (Jul.~2025)
+  \item Honorable Mention, Mathematical Contest in Modeling (MCM) (Feb.~2024)
+  \item First Place, ELC Sustainable Development Video Creation Competition (Apr.~2023)
+  \item Provincial Outstanding Class, Xi'an Jiaotong-Liverpool University (Jun.~2023)
+\end{bullets}
+
+% ======================= Skills =======================
+\section*{Skills}
+\begin{bullets}
+  \item \textbf{Programming:} Python, Java (proficient); C/C++, Embedded C, C\#
+  \item \textbf{AI \& Computer Vision:} OpenCV, MediaPipe, PyTorch, TensorFlow; CNNs, U-Net, Transformers; visual servoing
+  \item \textbf{Embedded \& Hardware:} Arduino, 8051 (Keil), GPS/4G/NFC modules, CAD and 3D printing, MATLAB
+  \item \textbf{Tools \& Design:} Git, MySQL, Unity, Android Studio, Figma, Photoshop, Premiere
+\end{bullets}
+
+% ======================= Leadership =======================
+\section*{Leadership \& Activities}
+\begin{bullets}
+  \item Director of Administration \& Finance, Student Union, XJTLU (Feb.~2023--Jun.~2024); Head of Publicity, International Innovation Society (Feb.--Nov.~2024); Class Monitor (2022--2023)
+  \item Translator Volunteer, International Wushu Invitational Tournament (2024); All-Subject Tutor (2022--2025)
+\end{bullets}
+
+\end{document}
